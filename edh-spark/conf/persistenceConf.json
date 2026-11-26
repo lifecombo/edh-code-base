@@ -1,0 +1,54 @@
+{
+        "secret": {
+                "secret_name": "sce-nonprod-edh-db-secret",
+                "region": "us-west-2"
+        },
+        "params": {
+                "bootstrap_server": "b-2.edhmskcluster.sq1p0z.c8.kafka.us-west-2.amazonaws.com:9092,b-1.edhmskcluster.sq1p0z.c8.kafka.us-west-2.amazonaws.com:9092,b-3.edhmskcluster.sq1p0z.c8.kafka.us-west-2.amazonaws.com:9092",
+                "batch_size": 5000,
+                "flush_interval": 5,
+                "db_schema": "analytics",
+                "kafka_topic": "meter_inverter_status"
+        },
+        "topics": {
+                "meter_inverter_status": {
+                        "schema": {
+                                "meter": "string",
+                                "meter_timestamp": "timestamp",
+                                "microgrid_kw": "double",
+                                "pv_inverter_status": "double",
+                                "pv_kw": "double"
+                        }
+                },
+                "eskom_meter_odd_interval": {
+                        "schema": {
+                                "meter": "string",
+                                "meter_timestamp": "timestamp",
+                                "microgrid_kw": "double",
+                                "pv_inverter_status": "double",
+                                "pv_kw": "double"
+                        }
+                },
+                "meter_inverter_standard_data": {
+                        "schema": {
+                                "meter": "string",
+                                "meter_timestamp": "timestamp",
+                                "microgrid_kw": "double",
+                                "pv_inverter_status": "double",
+                                "pv_kw": "double"
+                        }
+                },
+                "meter_inverter_bad_data": {
+                        "schema": {
+                                "meter": "string",
+                                "meter_timestamp": "timestamp",
+                                "microgrid_kw": "double",
+                                "pv_inverter_status": "double",
+                                "pv_kw": "double",
+                                "Quality": "string",
+                                "RuleID": "int",
+                                "FailReason": "string"
+                        }
+                }
+        }
+}

@@ -1,0 +1,76 @@
+{
+"MeterReadings":{
+    "EndDeviceEventType":"String",
+    "MeterReading":{
+        "isCoincidentTrigger":"boolean",
+        "EndDeviceEvents":"String",
+        "IntervalBlocks":{
+            "IntervalReadings":{
+                "reportedDateTime":"timeStamp",
+                "source":"String",
+                "timeStamp":"timeStamp",
+                "value":"String",
+                "ReadingQualities":{
+                    "comment":"String",
+                    "source":"String",
+                    "timeStamp":"timeStamp",
+                    "ReadingQualityType":"this one has attributeshould it be like dict or pass it directly"
+                },
+                "timePeriod":{
+                    "end":"timeStamp",
+                    "start":"timeStamp"
+                }
+            },
+            "PendingCalculation":{
+                "multiplyBeforeAdd":"String",
+                "offset":"Integer",
+                "scalarDenominator":"String",
+                "scalarFloat":"Float",
+                "scalarNumerator":"String",
+                "ReadingType":"this one has attributeshould it be like dict or pass it directly"
+            },
+            "ReadingType":"this one has attributeshould it be like dict or pass it directly"
+        },
+        "Meter":{
+            "mRID":"String",
+            "names":{
+                "name":"String",
+                "NameType":"String"
+            },
+            "status":"String"
+        },
+        "Readings":[
+            {"reason":"String",
+            "reportedDateTime":"timeStamp",
+            "source":"String",
+            "timeStamp":"timeStamp",
+            "value": "String",
+            "ReadingQualities":{
+                "comment":"String",
+                "source":"String",
+                "timeStamp":"timeStamp",
+                "ReadingQualityType":"this one has attributeshould it be like dict or pass it directly"
+
+            },
+            "ReadingType":"this one has attributeshould it be like dict or pass it directly",
+            "timePeriod":{
+                "end":"timeStamp",
+                "start":"timeStamp"
+            }
+        }
+        ],
+        "UsagePoint":{
+            "mRID":"String",
+            "names":{
+                "name":"String",
+                "NameType":"String"
+            }
+        },
+        "valuesInterval":{
+            "end":"timeStamp",
+            "start":"timeStamp"
+        }
+    }
+
+}
+}
